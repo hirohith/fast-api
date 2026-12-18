@@ -111,8 +111,7 @@ insurance-premium-prediction-fastapi/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/campusx-official/insurance-premium-prediction-fastapi.git
-cd insurance-premium-prediction-fastapi
+git clone https://github.com/hirohith/fast-api.git
 ```
 
 ### 2. Create and Activate a Virtual Environment
